@@ -12,7 +12,7 @@ import ReviewGrid from '../components/ReviewGrid.astro';
 import PhotoGallery from '../components/PhotoGallery.astro';
 import { clips, photos, reviews } from '../data/media';
 
-const featured = ['kaban-650-lrf', 'moskit-650-lrf', 'kaban-650-lrf-pro', 'dovod-pro-660-lrf', 'moskit-335-lrf', 'sinica-630', 'snegir-640', 'strekoza-brf-2000']
+const featured = ['kaban-650-lrf', 'moskit-650-lrf', 'kaban-650-lrf-pro', 'dovod-pro-660-lrf', 'moskit-335-lrf', 'sinica-630', 'strekoza-brf-2000', 'strekoza-brf-4000', 'snegir-640', 'snegir-1280', 'snegir-brf-10000', 'snegir-brf-3000']
   .map((slug) => productBySlug(slug)!);
 const homeClips = ['kaban-650-boar-shot', '16841-v0', '16649-v3', 'kaban-650-boar-28m', '16275-v1', '16773-v2'].map((id) => clips.find((c) => c.id === id)!);
 const homeReviews = ['9mudS-DqfW8', 'icvMXAZno3g', 'H5MGRJyTUuM', 'xJ95-S7H7XQ'].map((id) => reviews.find((r) => r.youtube === id)!);
