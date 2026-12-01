@@ -29,13 +29,15 @@
   "product__rikanv-strekoza-brf-2000": 391201503,
   "product__rikanv-strekoza-brf-4000": 391206503,
   "video": 391207203,
-  "not-found": 391212203
+  "not-found": 391212203,
+  "product__rikanv-snegir-brf-10000": 433545009,
+  "product__rikanv-snegir-brf-3000": 433546409
  },
  "records": {
   "_header/00-header.html": {
    "id": 5869012203,
    "page": 391139103,
-   "hash": "cd31442b62238bb5535879ecb871eb66"
+   "hash": "a26bc78b1ba989749e46428e910a17c3"
   },
   "_footer/00-footer.html": {
    "id": 5869012403,
@@ -50,7 +52,7 @@
   "_footer/02-lead.html": {
    "id": 5869013403,
    "page": 391139403,
-   "hash": "03c946d86fba13c70d1517cbd6bc4a02"
+   "hash": "d961f9855379791dbc23302c892881fd"
   },
   "_footer/03-toast.html": {
    "id": 5869013603,
@@ -65,12 +67,12 @@
   "index/01-section.html": {
    "id": 5869013803,
    "page": 391139603,
-   "hash": "9e572a6dbd881fe77ed7179f36d7e693"
+   "hash": "cac18e7226c92ac1acb8911862157752"
   },
   "index/02-section.html": {
    "id": 5869014903,
    "page": 391139603,
-   "hash": "7819846c115de2265083ba74f54a8cd2"
+   "hash": "f90ad81fc3ef5dfbec3a1933984c6bf7"
   },
   "index/03-section.html": {
    "id": 5869015203,
@@ -115,12 +117,12 @@
   "cart/02-layout.html": {
    "id": 5869035803,
    "page": 391151803,
-   "hash": "51f64f02cb5cdffab867e68eb9f8de1f"
+   "hash": "559ca35569d45afa64d37f86a7960dd8"
   },
   "catalog__binokli/00-intro.html": {
    "id": 5869036003,
    "page": 391072003,
-   "hash": "dc52823bf688300e35cb13e21b858b2c"
+   "hash": "973b09e922250d92c5086066892c1513"
   },
   "catalog__binokli/01-sub.html": {
    "id": 5869036103,
@@ -160,7 +162,7 @@
   "catalog__dalnomery/02-grid.html": {
    "id": 5869037403,
    "page": 391153003,
-   "hash": "dfd9493860de8054703140f0a8fc1e2a"
+   "hash": "1ddc3c981e7992218bfd4415e069eec6"
   },
   "catalog__dalnomery/03-section.html": {
    "id": 5869037503,
@@ -185,22 +187,22 @@
   "catalog/00-intro.html": {
    "id": 5869055503,
    "page": 391157503,
-   "hash": "e81ffa0c67d8cf1d29502dc6a76b557b"
+   "hash": "4f3a6fa36ba43f864f5a7f55872bdf43"
   },
   "catalog/01-toolbar.html": {
    "id": 5869055603,
    "page": 391157503,
-   "hash": "d451affd537a10f6cb8c2c4d978b9e48"
+   "hash": "7d2b6798a267f1cde5cfa24ec299d8c5"
   },
   "catalog/02-grid.html": {
    "id": 5869055703,
    "page": 391157503,
-   "hash": "cea8fa03c03cf30cd6e9ae2ba75282ea"
+   "hash": "84815ce86fef0087ba55da9ba68d3c99"
   },
   "catalog/03-section.html": {
    "id": 5869055903,
    "page": 391157503,
-   "hash": "35770a020893a375e68ea4aa974de91d"
+   "hash": "cef21460e8473b8339c7e023f2b83b84"
   },
   "catalog/04-consult.html": {
    "id": 5869056003,
@@ -240,7 +242,7 @@
   "catalog__teplovizory-nablyudeniya/02-grid.html": {
    "id": 5869057003,
    "page": 391158203,
-   "hash": "5de9f2e3d32548353920cc186178c79d"
+   "hash": "fb0d7ca227a6c4aa29909368a394154a"
   },
   "catalog__teplovizory-nablyudeniya/03-section.html": {
    "id": 5869057103,
@@ -255,7 +257,7 @@
   "compare/01-controls.html": {
    "id": 5869069103,
    "page": 391164403,
-   "hash": "4d4dcca5fe2ac0afe71d48892989b229"
+   "hash": "2e1e244484d6e733f772453b9acf3e07"
   },
   "compare/02-empty.html": {
    "id": 5869069203,
@@ -265,7 +267,7 @@
   "compare/03-table-wrap.html": {
    "id": 5869069303,
    "page": 391164403,
-   "hash": "1a83976a6307d52b1b3eeb1045d547df"
+   "hash": "4633466e7b7b7df84645df57ba685e4e"
   },
   "dostavka-i-oplata/00-intro.html": {
    "id": 5869069403,
@@ -660,7 +662,7 @@
   "product__rikanv-sinica-630/00-product.html": {
    "id": 5869170603,
    "page": 391194303,
-   "hash": "48b26269db992537fe1da55fec5b330a"
+   "hash": "2ed759f5a60bee645a6f133e18483e89"
   },
   "product__rikanv-sinica-630/01-tabs.html": {
    "id": 5869170703,
@@ -685,7 +687,7 @@
   "product__rikanv-sinica-630/05-sticky-buy.html": {
    "id": 5869171203,
    "page": 391194303,
-   "hash": "b4ddebabbff633be3b92199dc93dc120"
+   "hash": "dae37fc57eb77cb6546cc9cac6320db9"
   },
   "product__rikanv-snegir-1280/00-product.html": {
    "id": 5869171503,
@@ -715,7 +717,7 @@
   "product__rikanv-snegir-1280/05-pohozhie.html": {
    "id": 5869182803,
    "page": 391195303,
-   "hash": "d6b786da910223aec884887f8baa434b"
+   "hash": "f1f26b1704b292d351227a3f8c219b8b"
   },
   "product__rikanv-snegir-1280/06-section.html": {
    "id": 5869182903,
@@ -755,7 +757,7 @@
   "product__rikanv-snegir-640/05-pohozhie.html": {
    "id": 5869183903,
    "page": 391200703,
-   "hash": "cfe356ffec87624d469f6e6bc2b168a2"
+   "hash": "e790d6f1cf9bbf303bb58b13b8374085"
   },
   "product__rikanv-snegir-640/06-section.html": {
    "id": 5869184003,
@@ -795,7 +797,7 @@
   "product__rikanv-strekoza-brf-2000/05-pohozhie.html": {
    "id": 5869195503,
    "page": 391201503,
-   "hash": "c678c10f04e3f4aa83fff7e09f6ae30b"
+   "hash": "9b7a5ba3bad40072dd74678fdbdd12b9"
   },
   "product__rikanv-strekoza-brf-2000/06-section.html": {
    "id": 5869195703,
@@ -835,7 +837,7 @@
   "product__rikanv-strekoza-brf-4000/05-pohozhie.html": {
    "id": 5869197003,
    "page": 391206503,
-   "hash": "783216e03d0bff7150d0d037b5f74c4a"
+   "hash": "236cb687b70d70c68ae61b5315b1ea34"
   },
   "product__rikanv-strekoza-brf-4000/06-section.html": {
    "id": 5869197103,
@@ -881,6 +883,96 @@
    "id": 5869218203,
    "page": 391212203,
    "hash": "8e8a69c8c968322f3b2312fb95eeb07d"
+  },
+  "catalog__binokli/01-toolbar.html": {
+   "id": 6410560001,
+   "page": 391072003,
+   "hash": "2aa47463b4eb0d135a990995de58bd66"
+  },
+  "catalog__binokli/02-grid.html": {
+   "id": 6410560101,
+   "page": 391072003,
+   "hash": "3744da31f15ea0f52907b377a7a7011e"
+  },
+  "catalog__binokli/03-soon-row.html": {
+   "id": 6410561301,
+   "page": 391072003,
+   "hash": "b4d5ac10c25f18cd57d20262be384110"
+  },
+  "catalog__binokli/04-section.html": {
+   "id": 6410566101,
+   "page": 391072003,
+   "hash": "6183dce75617c3dc64266897f2ad0d8d"
+  },
+  "product__rikanv-snegir-brf-10000/00-product.html": {
+   "id": 6410651701,
+   "page": 433545009,
+   "hash": "fb254e2ee3869ac05683ed7f029e8443"
+  },
+  "product__rikanv-snegir-brf-10000/01-tabs.html": {
+   "id": 6410652601,
+   "page": 433545009,
+   "hash": "fcdc448ad3eca82b4c123f2b0c7f2620"
+  },
+  "product__rikanv-snegir-brf-10000/02-opisanie.html": {
+   "id": 6410653801,
+   "page": 433545009,
+   "hash": "164cb488404238ff5f3a165cb9044dd3"
+  },
+  "product__rikanv-snegir-brf-10000/03-harakteristiki.html": {
+   "id": 6410654601,
+   "page": 433545009,
+   "hash": "7e2b3e6d4b0d16ff97ec1d3320c475e0"
+  },
+  "product__rikanv-snegir-brf-10000/04-pohozhie.html": {
+   "id": 6410655501,
+   "page": 433545009,
+   "hash": "ffcee8b2c34b50b6c1ecb66b950aaadc"
+  },
+  "product__rikanv-snegir-brf-10000/05-section.html": {
+   "id": 6410656401,
+   "page": 433545009,
+   "hash": "f56215c3bafc38f1a2e3d7f933b4f149"
+  },
+  "product__rikanv-snegir-brf-10000/06-sticky-buy.html": {
+   "id": 6410658601,
+   "page": 433545009,
+   "hash": "9c75353b5847530c3263649e5f347fd4"
+  },
+  "product__rikanv-snegir-brf-3000/00-product.html": {
+   "id": 6410660301,
+   "page": 433546409,
+   "hash": "34a7af33f33f8d22facbf3ac74eacb02"
+  },
+  "product__rikanv-snegir-brf-3000/01-tabs.html": {
+   "id": 6410661401,
+   "page": 433546409,
+   "hash": "fcdc448ad3eca82b4c123f2b0c7f2620"
+  },
+  "product__rikanv-snegir-brf-3000/02-opisanie.html": {
+   "id": 6410662901,
+   "page": 433546409,
+   "hash": "385329f5d0f16663bb7b9f46ea48f241"
+  },
+  "product__rikanv-snegir-brf-3000/03-harakteristiki.html": {
+   "id": 6410664501,
+   "page": 433546409,
+   "hash": "7eed40896b6df8ae8ae2c46b61bb7aca"
+  },
+  "product__rikanv-snegir-brf-3000/04-pohozhie.html": {
+   "id": 6410710101,
+   "page": 433546409,
+   "hash": "77c8ad462874acdbfc18c5d9e557fbaa"
+  },
+  "product__rikanv-snegir-brf-3000/05-section.html": {
+   "id": 6410710401,
+   "page": 433546409,
+   "hash": "9ebccb7c414a72ed9489ee3ae123eba7"
+  },
+  "product__rikanv-snegir-brf-3000/06-sticky-buy.html": {
+   "id": 6410711201,
+   "page": 433546409,
+   "hash": "52647bac6a45288dc4b92dfd77edba0e"
   }
  },
  "store": {
@@ -903,7 +995,9 @@
    "snegir-640": 589335918234,
    "snegir-1280": 745993711414,
    "strekoza-brf-2000": 905925488914,
-   "strekoza-brf-4000": 259975526914
+   "strekoza-brf-4000": 259975526914,
+   "snegir-brf-3000": 908396680873,
+   "snegir-brf-10000": 516276699143
   }
  }
 }
