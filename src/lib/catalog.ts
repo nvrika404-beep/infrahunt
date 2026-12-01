@@ -4,7 +4,7 @@ import { categories, categoryOf, lines, productCopy, type Category, type Product
 interface RawGroup { title: string; rows: [string, string][] }
 interface RawImage { src: string; thumb: string; w: number; h: number }
 interface RawProduct {
-  slug: string; line: string; category: string; name: string; description: string;
+  slug: string; line: string; category: string; kind?: string; name: string; description: string;
   price: number | null; availability: string | null; groups: RawGroup[]; images: RawImage[];
   faq: [string, string][]; source: string;
 }
@@ -17,6 +17,8 @@ export interface Product {
   url: string;
   name: string;
   shortName: string;
+  // Тип прибора для заголовка и фида: свой у товара или общий для раздела.
+  kind: string;
   line: string;
   lineName: string;
   category: Category;
@@ -116,6 +118,7 @@ export const products: Product[] = (raw as RawProduct[]).map((p) => {
     url: `/product/rikanv-${p.slug}/`,
     name: p.name,
     shortName: p.name.replace(/^RikaNV\s+/, ''),
+    kind: p.kind ?? categories.find((c) => c.slug === categoryOf[p.category])!.kind,
     line: p.line,
     lineName: lines[p.line].name,
     category: categories.find((c) => c.slug === categoryOf[p.category])!,

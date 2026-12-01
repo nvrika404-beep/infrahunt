@@ -36,7 +36,7 @@ p.groups.forEach((g, i) => {
   specColumns[c].push({ g, i });
   columnRows[c] += g.rows.length + 2;
 });
-const fullName = `${p.category.kind} ${p.name}`;
+const fullName = `${p.kind} ${p.name}`;
 const seoTitle = `${fullName} — купить, цена ${p.price ? p.priceText : 'по запросу'}`;
 const seoDescription = `${fullName}. ${p.copy.lead} ${p.price ? `Цена ${p.priceText}.` : 'Цена по запросу.'} ${p.availabilityText}, доставка по России, гарантия производителя.`;
 
@@ -97,7 +97,7 @@ const productLd = {
 
     <div class="info">
       <a class="line" href={`/catalog/${p.category.slug}/`}>{line.name} · {line.tagline}</a>
-      <h1><span class="kind">{p.category.kind}</span> {p.name}</h1>
+      <h1><span class="kind">{p.kind}</span> {p.name}</h1>
       <p class="lead">{p.copy.lead}</p>
       <dl class="highlights">
         {p.copy.highlights.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}

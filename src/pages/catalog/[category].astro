@@ -13,7 +13,7 @@ export function getStaticPaths() {
 
 const { category: c } = Astro.props as { category: Category };
 const items = productsIn(c.slug);
-const soonGroups = c.slug === 'binokli' ? ['Тепловизионные бинокли', 'Дневные бинокли'] : [];
+const soonGroups = c.slug === 'binokli' ? ['Тепловизионные бинокли'] : [];
 const itemList = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
@@ -31,7 +31,6 @@ const itemList = {
 
     {items.length > 0 && (
       <>
-        {c.slug === 'binokli' && <h2 class="sub">Мультиспектральные бинокли Snegir</h2>}
         <CatalogGrid items={items} />
       </>
     )}

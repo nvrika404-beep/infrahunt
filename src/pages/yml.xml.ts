@@ -16,7 +16,7 @@ export function GET() {
       <currencyId>RUR</currencyId>
       <categoryId>${used.indexOf(p.category) + 1}</categoryId>
 ${p.images.slice(0, 5).map((img) => `      <picture>${abs(img.src)}</picture>`).join('\n')}
-      <name>${esc(`${p.category.kind} ${p.name}`)}</name>
+      <name>${esc(`${p.kind} ${p.name}`)}</name>
       <vendor>RikaNV</vendor>
       <model>${esc(p.shortName)}</model>
       <description>${esc([p.copy.lead, ...p.copy.body].join(' '))}</description>

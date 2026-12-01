@@ -13,7 +13,7 @@ const [first, second] = p.images;
   </a>
   <div class="body">
     <p class="line">{p.category.title}</p>
-    <h3><a href={p.url}>{p.name}</a></h3>
+    <h3><a href={p.url}>{p.name.replace(/-(?=\d)/g, '\u2011')}</a></h3>
     <ul class="specs">
       {p.copy.highlights.slice(0, 3).map(([k, v]) => <li><span>{k}</span><b>{v}</b></li>)}
     </ul>
