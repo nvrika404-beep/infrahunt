@@ -31,13 +31,16 @@
   "video": 391207203,
   "not-found": 391212203,
   "product__rikanv-snegir-brf-10000": 433545009,
-  "product__rikanv-snegir-brf-3000": 433546409
+  "product__rikanv-snegir-brf-3000": 433546409,
+  "product__rikanv-ovod-h50-lrf": 462473609,
+  "product__rikanv-ovod-l25": 462476909,
+  "product__rikanv-ovod-m35-lrf": 462477409
  },
  "records": {
   "_header/00-header.html": {
    "id": 5869012203,
    "page": 391139103,
-   "hash": "a26bc78b1ba989749e46428e910a17c3"
+   "hash": "26dd78d3d5cb6f8a594d52ec43790500"
   },
   "_footer/00-footer.html": {
    "id": 5869012403,
@@ -52,7 +55,7 @@
   "_footer/02-lead.html": {
    "id": 5869013403,
    "page": 391139403,
-   "hash": "476c5d36257ea07f374aad6df0aee207"
+   "hash": "de11a0b89492b80155ae454cd9fb26a5"
   },
   "_footer/03-toast.html": {
    "id": 5869013603,
@@ -67,7 +70,7 @@
   "index/01-section.html": {
    "id": 5869013803,
    "page": 391139603,
-   "hash": "cac18e7226c92ac1acb8911862157752"
+   "hash": "76dfd0584d4d0b393c790ec853bebafc"
   },
   "index/02-section.html": {
    "id": 5869014903,
@@ -117,7 +120,7 @@
   "cart/02-layout.html": {
    "id": 5869035803,
    "page": 391151803,
-   "hash": "236f54b321d9467d2094e9278de354cc"
+   "hash": "5a377dfd62e91ea3aaf366821986c6d7"
   },
   "catalog__binokli/00-intro.html": {
    "id": 5869036003,
@@ -187,22 +190,22 @@
   "catalog/00-intro.html": {
    "id": 5869055503,
    "page": 391157503,
-   "hash": "4f3a6fa36ba43f864f5a7f55872bdf43"
+   "hash": "d9d1e0bdc4793c321d384f001d273a00"
   },
   "catalog/01-toolbar.html": {
    "id": 5869055603,
    "page": 391157503,
-   "hash": "7d2b6798a267f1cde5cfa24ec299d8c5"
+   "hash": "11c37cf57fc06e936ce2534126c37ac0"
   },
   "catalog/02-grid.html": {
    "id": 5869055703,
    "page": 391157503,
-   "hash": "5db3ebf0b19df785678a33116c8b3e6a"
+   "hash": "c5b4dfa27bfda510d8c25c8227207418"
   },
   "catalog/03-section.html": {
    "id": 5869055903,
    "page": 391157503,
-   "hash": "cef21460e8473b8339c7e023f2b83b84"
+   "hash": "92b17154e050a21d9dc9872bf2d68fbe"
   },
   "catalog/04-consult.html": {
    "id": 5869056003,
@@ -212,7 +215,7 @@
   "catalog__teplovizionnye-pricely/00-intro.html": {
    "id": 5869056203,
    "page": 391157803,
-   "hash": "ac23ac3d5a8c570931e995cb2b617fb2"
+   "hash": "720e7d00d6d40b72911e07ac679447fa"
   },
   "catalog__teplovizionnye-pricely/01-toolbar.html": {
    "id": 5869056403,
@@ -222,7 +225,7 @@
   "catalog__teplovizionnye-pricely/02-grid.html": {
    "id": 5869056603,
    "page": 391157803,
-   "hash": "a948bab0fad2497b15db969f2e8e1516"
+   "hash": "2e5c0a72690cac835262336ba3d7b861"
   },
   "catalog__teplovizionnye-pricely/03-section.html": {
    "id": 5869056703,
@@ -257,7 +260,7 @@
   "compare/01-controls.html": {
    "id": 5869069103,
    "page": 391164403,
-   "hash": "2e1e244484d6e733f772453b9acf3e07"
+   "hash": "138b6d646044297ec445f62fbff1c2ae"
   },
   "compare/02-empty.html": {
    "id": 5869069203,
@@ -267,7 +270,7 @@
   "compare/03-table-wrap.html": {
    "id": 5869069303,
    "page": 391164403,
-   "hash": "a2c1f115530720e2de26515f273efc26"
+   "hash": "6a2d82e2021b8c76ea402c229f36b7ea"
   },
   "dostavka-i-oplata/00-intro.html": {
    "id": 5869069403,
@@ -973,6 +976,111 @@
    "id": 6410711201,
    "page": 433546409,
    "hash": "52647bac6a45288dc4b92dfd77edba0e"
+  },
+  "product__rikanv-ovod-h50-lrf/00-product.html": {
+   "id": 6767419401,
+   "page": 462473609,
+   "hash": "28173cbc5e33d0f9f6f7c6a3fba6bb7a"
+  },
+  "product__rikanv-ovod-h50-lrf/01-tabs.html": {
+   "id": 6767419701,
+   "page": 462473609,
+   "hash": "fcdc448ad3eca82b4c123f2b0c7f2620"
+  },
+  "product__rikanv-ovod-h50-lrf/02-opisanie.html": {
+   "id": 6767420101,
+   "page": 462473609,
+   "hash": "a803782e19ed54548ad65e7b62eee846"
+  },
+  "product__rikanv-ovod-h50-lrf/03-harakteristiki.html": {
+   "id": 6767466201,
+   "page": 462473609,
+   "hash": "00df23e64ab2813e3dee115e49cfb721"
+  },
+  "product__rikanv-ovod-h50-lrf/04-pohozhie.html": {
+   "id": 6767466501,
+   "page": 462473609,
+   "hash": "8b18e86dd6f8b7ea40b9b526c6fd5315"
+  },
+  "product__rikanv-ovod-h50-lrf/05-section.html": {
+   "id": 6767466901,
+   "page": 462473609,
+   "hash": "0000f4604537aef1334a82c91af56557"
+  },
+  "product__rikanv-ovod-h50-lrf/06-sticky-buy.html": {
+   "id": 6767467401,
+   "page": 462473609,
+   "hash": "db3721abbff0aec4ab176ecbb3f99dcd"
+  },
+  "product__rikanv-ovod-l25/00-product.html": {
+   "id": 6767468001,
+   "page": 462476909,
+   "hash": "03722f3500750f1164e8b4287ef47cb0"
+  },
+  "product__rikanv-ovod-l25/01-tabs.html": {
+   "id": 6767469401,
+   "page": 462476909,
+   "hash": "fcdc448ad3eca82b4c123f2b0c7f2620"
+  },
+  "product__rikanv-ovod-l25/02-opisanie.html": {
+   "id": 6767469601,
+   "page": 462476909,
+   "hash": "bad4bc71be036d85a04165dc451699ff"
+  },
+  "product__rikanv-ovod-l25/03-harakteristiki.html": {
+   "id": 6767470001,
+   "page": 462476909,
+   "hash": "eddac87723b7e676ef5dba4a8887a98e"
+  },
+  "product__rikanv-ovod-l25/04-pohozhie.html": {
+   "id": 6767470401,
+   "page": 462476909,
+   "hash": "3423dab6c6b8a980d71f0bcbc1ca0e23"
+  },
+  "product__rikanv-ovod-l25/05-section.html": {
+   "id": 6767470801,
+   "page": 462476909,
+   "hash": "fe3e8c12e1e915932fc02a19f56fc324"
+  },
+  "product__rikanv-ovod-l25/06-sticky-buy.html": {
+   "id": 6767471601,
+   "page": 462476909,
+   "hash": "4d4f6a1099f4b8dec77ce0ed28157793"
+  },
+  "product__rikanv-ovod-m35-lrf/00-product.html": {
+   "id": 6767472401,
+   "page": 462477409,
+   "hash": "dfa99343de7d1e77b49b4297fde585f5"
+  },
+  "product__rikanv-ovod-m35-lrf/01-tabs.html": {
+   "id": 6767474001,
+   "page": 462477409,
+   "hash": "fcdc448ad3eca82b4c123f2b0c7f2620"
+  },
+  "product__rikanv-ovod-m35-lrf/02-opisanie.html": {
+   "id": 6767479301,
+   "page": 462477409,
+   "hash": "3210e31ac16d7cda7301a50eded1f4cb"
+  },
+  "product__rikanv-ovod-m35-lrf/03-harakteristiki.html": {
+   "id": 6767479701,
+   "page": 462477409,
+   "hash": "ffd4b3e4f1d46c44fd07afa6bf359afd"
+  },
+  "product__rikanv-ovod-m35-lrf/04-pohozhie.html": {
+   "id": 6767516001,
+   "page": 462477409,
+   "hash": "0ac5702bb8fcffd59982033ccca659b5"
+  },
+  "product__rikanv-ovod-m35-lrf/05-section.html": {
+   "id": 6767516901,
+   "page": 462477409,
+   "hash": "429752767a954e6d25f1688c38502bdd"
+  },
+  "product__rikanv-ovod-m35-lrf/06-sticky-buy.html": {
+   "id": 6767518301,
+   "page": 462477409,
+   "hash": "382e82ace68dc6ba862e2b35ad6ab106"
   }
  },
  "store": {
@@ -997,7 +1105,10 @@
    "strekoza-brf-2000": 905925488914,
    "strekoza-brf-4000": 259975526914,
    "snegir-brf-3000": 908396680873,
-   "snegir-brf-10000": 516276699143
+   "snegir-brf-10000": 516276699143,
+   "ovod-l25": 920245432453,
+   "ovod-m35-lrf": 328938661933,
+   "ovod-h50-lrf": 288054866903
   }
  }
 }
