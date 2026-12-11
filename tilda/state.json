@@ -52,7 +52,7 @@
   "_footer/02-lead.html": {
    "id": 5869013403,
    "page": 391139403,
-   "hash": "d961f9855379791dbc23302c892881fd"
+   "hash": "476c5d36257ea07f374aad6df0aee207"
   },
   "_footer/03-toast.html": {
    "id": 5869013603,
@@ -72,7 +72,7 @@
   "index/02-section.html": {
    "id": 5869014903,
    "page": 391139603,
-   "hash": "6fc85c3b904c43f25bc7ca28e9fec810"
+   "hash": "db0e204f89f9745de1c7f1f46d884977"
   },
   "index/03-section.html": {
    "id": 5869015203,
@@ -87,7 +87,7 @@
   "index/05-section.html": {
    "id": 5869015503,
    "page": 391139603,
-   "hash": "fd1fa10ecbf677c45b097b169678624d"
+   "hash": "cd9d3d991c76454ad949604715e8c71e"
   },
   "index/06-section.html": {
    "id": 5869015603,
@@ -117,7 +117,7 @@
   "cart/02-layout.html": {
    "id": 5869035803,
    "page": 391151803,
-   "hash": "559ca35569d45afa64d37f86a7960dd8"
+   "hash": "236f54b321d9467d2094e9278de354cc"
   },
   "catalog__binokli/00-intro.html": {
    "id": 5869036003,
@@ -197,7 +197,7 @@
   "catalog/02-grid.html": {
    "id": 5869055703,
    "page": 391157503,
-   "hash": "84815ce86fef0087ba55da9ba68d3c99"
+   "hash": "5db3ebf0b19df785678a33116c8b3e6a"
   },
   "catalog/03-section.html": {
    "id": 5869055903,
@@ -222,7 +222,7 @@
   "catalog__teplovizionnye-pricely/02-grid.html": {
    "id": 5869056603,
    "page": 391157803,
-   "hash": "920f427f21158a916d80f48b4bd011a7"
+   "hash": "a948bab0fad2497b15db969f2e8e1516"
   },
   "catalog__teplovizionnye-pricely/03-section.html": {
    "id": 5869056703,
@@ -267,7 +267,7 @@
   "compare/03-table-wrap.html": {
    "id": 5869069303,
    "page": 391164403,
-   "hash": "4633466e7b7b7df84645df57ba685e4e"
+   "hash": "a2c1f115530720e2de26515f273efc26"
   },
   "dostavka-i-oplata/00-intro.html": {
    "id": 5869069403,
@@ -342,7 +342,7 @@
   "product__rikanv-dovod-pro-1275-lrf/00-product.html": {
    "id": 5869083903,
    "page": 391170903,
-   "hash": "62c06fd3a81e7c3c10792e0e6694fff2"
+   "hash": "f3738896fa416a5c9bb7681c0158881f"
   },
   "product__rikanv-dovod-pro-1275-lrf/01-tabs.html": {
    "id": 5869084003,
@@ -367,7 +367,7 @@
   "product__rikanv-dovod-pro-1275-lrf/05-pohozhie.html": {
    "id": 5869084403,
    "page": 391170903,
-   "hash": "94747b1eac5b816115bc4165b2fe0023"
+   "hash": "5fe6618052186bf316c27f4a32144614"
   },
   "product__rikanv-dovod-pro-1275-lrf/06-section.html": {
    "id": 5869084503,
@@ -377,12 +377,12 @@
   "product__rikanv-dovod-pro-1275-lrf/07-sticky-buy.html": {
    "id": 5869084703,
    "page": 391170903,
-   "hash": "8a34be2e190d780c47aa7ad43fecf886"
+   "hash": "fcdc8fbe96c1e994bd0dc91cdf389e9a"
   },
   "product__rikanv-dovod-pro-660-lrf/00-product.html": {
    "id": 5869086203,
    "page": 391172003,
-   "hash": "9f8ed40dfbc197402b2ca053dbbd0500"
+   "hash": "99e5712d0d9675de270c52d802628863"
   },
   "product__rikanv-dovod-pro-660-lrf/01-tabs.html": {
    "id": 5869086303,
@@ -407,7 +407,7 @@
   "product__rikanv-dovod-pro-660-lrf/05-pohozhie.html": {
    "id": 5869112103,
    "page": 391172003,
-   "hash": "8171d22c2a9514f574ea612d02603351"
+   "hash": "3640f4bca04a1067dd0a2d55a9e0c1e7"
   },
   "product__rikanv-dovod-pro-660-lrf/06-section.html": {
    "id": 5869112303,
@@ -417,12 +417,12 @@
   "product__rikanv-dovod-pro-660-lrf/07-sticky-buy.html": {
    "id": 5869112403,
    "page": 391172003,
-   "hash": "705bad4f3545226bbf02fbbe8e41a9d9"
+   "hash": "79d26a40319439d00f974caf4ce1f9ec"
   },
   "product__rikanv-kaban-335-lrf/00-product.html": {
    "id": 5869112603,
    "page": 391176903,
-   "hash": "a713fc9bfaaf0a8dc4c6160f151ff07d"
+   "hash": "6ea53e58cb6fd2f8154c3fdb733ef5df"
   },
   "product__rikanv-kaban-335-lrf/01-tabs.html": {
    "id": 5869112803,
@@ -447,7 +447,7 @@
   "product__rikanv-kaban-335-lrf/05-pohozhie.html": {
    "id": 5869113403,
    "page": 391176903,
-   "hash": "e58282c0100cf6acc9c3f36d70634393"
+   "hash": "98c90e13a047a97a2cbbe95a91b31ac5"
   },
   "product__rikanv-kaban-335-lrf/06-section.html": {
    "id": 5869113503,
@@ -457,12 +457,12 @@
   "product__rikanv-kaban-335-lrf/07-sticky-buy.html": {
    "id": 5869113703,
    "page": 391176903,
-   "hash": "a87ea9778b56f092db6541c4e19ea05f"
+   "hash": "8b982509354b583a1472c0d37e349b9c"
   },
   "product__rikanv-kaban-350-lrf/00-product.html": {
    "id": 5869113903,
    "page": 391178103,
-   "hash": "fd3ab5b683a66c90e58c54e3ced992fe"
+   "hash": "00c4b563ff195100b396ac1af8e47848"
   },
   "product__rikanv-kaban-350-lrf/01-tabs.html": {
    "id": 5869114003,
@@ -487,7 +487,7 @@
   "product__rikanv-kaban-350-lrf/05-pohozhie.html": {
    "id": 5869126703,
    "page": 391178103,
-   "hash": "d681664c3d5a5590cd01c10cb592b23b"
+   "hash": "b8a01b473c682de2a9535c5f140eb07b"
   },
   "product__rikanv-kaban-350-lrf/06-section.html": {
    "id": 5869126803,
@@ -497,12 +497,12 @@
   "product__rikanv-kaban-350-lrf/07-sticky-buy.html": {
    "id": 5869126903,
    "page": 391178103,
-   "hash": "c466cd304f76084578834f026e44edc2"
+   "hash": "196c5d5b2efa96bec90845f4e69b0554"
   },
   "product__rikanv-kaban-650-lrf-pro/00-product.html": {
    "id": 5869127003,
    "page": 391182103,
-   "hash": "3713958edffd88e648c77b8fbdbb23e0"
+   "hash": "b7ef048724fcdd16fa934553e5c074b0"
   },
   "product__rikanv-kaban-650-lrf-pro/01-tabs.html": {
    "id": 5869127103,
@@ -527,7 +527,7 @@
   "product__rikanv-kaban-650-lrf-pro/05-pohozhie.html": {
    "id": 5869127903,
    "page": 391182103,
-   "hash": "0b93d5e10ae1d76e41daa0965ca7c4dc"
+   "hash": "70c9e864be9f2da323eac8439265aadf"
   },
   "product__rikanv-kaban-650-lrf-pro/06-section.html": {
    "id": 5869128003,
@@ -537,12 +537,12 @@
   "product__rikanv-kaban-650-lrf-pro/07-sticky-buy.html": {
    "id": 5869128103,
    "page": 391182103,
-   "hash": "7076242ce7906f7fbcf1443526b55a68"
+   "hash": "1775ce020a49e180c8d4f593a1b4ba45"
   },
   "product__rikanv-kaban-650-lrf/00-product.html": {
    "id": 5869128203,
    "page": 391183203,
-   "hash": "69ffa90a56614f16135777a06a0cf8bb"
+   "hash": "a11083b639bbda83c401864c94e57669"
   },
   "product__rikanv-kaban-650-lrf/01-tabs.html": {
    "id": 5869145203,
@@ -567,7 +567,7 @@
   "product__rikanv-kaban-650-lrf/05-pohozhie.html": {
    "id": 5869145603,
    "page": 391183203,
-   "hash": "ccc579c85549801fd799630c01c46e91"
+   "hash": "e47c7cb7509f585fe195d7413a7107a8"
   },
   "product__rikanv-kaban-650-lrf/06-section.html": {
    "id": 5869145803,
@@ -577,12 +577,12 @@
   "product__rikanv-kaban-650-lrf/07-sticky-buy.html": {
    "id": 5869145903,
    "page": 391183203,
-   "hash": "76933378d85d39d5702be1e2ee49a245"
+   "hash": "73378c749b60760e90496d422560c83f"
   },
   "product__rikanv-moskit-335-lrf/00-product.html": {
    "id": 5869146103,
    "page": 391187403,
-   "hash": "c0dd92a13075304481c4adaabcff8ff1"
+   "hash": "c9b07eeb80d4fa327637a8d01de7971c"
   },
   "product__rikanv-moskit-335-lrf/01-tabs.html": {
    "id": 5869146403,
@@ -607,7 +607,7 @@
   "product__rikanv-moskit-335-lrf/05-pohozhie.html": {
    "id": 5869147003,
    "page": 391187403,
-   "hash": "9ed64d13cea22912cf27c818478f8954"
+   "hash": "c9df818b5123ab1ec3d9db7799d543c8"
   },
   "product__rikanv-moskit-335-lrf/06-section.html": {
    "id": 5869147203,
@@ -617,12 +617,12 @@
   "product__rikanv-moskit-335-lrf/07-sticky-buy.html": {
    "id": 5869147403,
    "page": 391187403,
-   "hash": "38591ffc12b6dd98b411170ed9b2e0d9"
+   "hash": "155adc227b75b0a26a6b19c38e35bd6f"
   },
   "product__rikanv-moskit-650-lrf/00-product.html": {
    "id": 5869169303,
    "page": 391188203,
-   "hash": "b70b67178fbfd6457815a50641f82cb6"
+   "hash": "0cab3d084402069c0896d3f9871f9d2b"
   },
   "product__rikanv-moskit-650-lrf/01-tabs.html": {
    "id": 5869169503,
@@ -647,7 +647,7 @@
   "product__rikanv-moskit-650-lrf/05-pohozhie.html": {
    "id": 5869170103,
    "page": 391188203,
-   "hash": "104d5f35b9d537c10140c78bf2f243e4"
+   "hash": "f34f0e078aacfe34257f47c02fd92247"
   },
   "product__rikanv-moskit-650-lrf/06-section.html": {
    "id": 5869170203,
@@ -657,7 +657,7 @@
   "product__rikanv-moskit-650-lrf/07-sticky-buy.html": {
    "id": 5869170403,
    "page": 391188203,
-   "hash": "b79d4a4b3e111fe1d67ade654a3dd348"
+   "hash": "a64540f79e8536d8f5a5e177d53d086b"
   },
   "product__rikanv-sinica-630/00-product.html": {
    "id": 5869170603,
